@@ -11,13 +11,13 @@ redirect_from:
 
 Học vấn
 ======
-* **Học viện Công nghệ Bưu chính Viễn thông (PTIT)**
-  * Chuyên ngành: Kỹ thuật Điện tử Viễn thông
-  * Thời gian: 2022 - Hiện tại
-  * Các môn học tiêu biểu: Tín hiệu và hệ thống, Vi điều khiển, Lập trình C++, Kinh tế vĩ mô.
+* **Học viện Công nghệ Bưu chính Viễn thông cơ sở tại thành phố Hồ Chí Minh (PTITHCM)**
+  * Chuyên ngành: Công nghệ Internet vạn vật (IOT)
+  * Thời gian: 2023 - Hiện tại
 
 Kỹ năng
 ======
+
 | Lĩnh vực | Công cụ & Công nghệ |
 | :--- | :--- |
 | **Lập trình** | C/C++, Python, Markdown |
@@ -28,24 +28,23 @@ Kỹ năng
 Kinh nghiệm dự án
 ======
 ### 1. Hệ thống giám sát nhiệt độ 3 kênh LM35 (Teamwork)
-* **Mô tả:** Thiết kế hệ thống đọc dữ liệu từ 3 cảm biến LM35, xử lý dữ liệu và xuất kết quả lên máy tính thông qua Serial.
-* **Công nghệ sử dụng:** Arduino, C++, JSON.
-* **Kỹ năng Git ứng dụng:** Sử dụng mô hình Feature Branch Workflow để làm việc nhóm; trực tiếp xử lý xung đột (Merge Conflict) thủ công để kết hợp logic đọc 3 kênh và định dạng xuất dữ liệu JSON.
+* **Mô tả:** Thiết kế hệ thống đọc dữ liệu từ 3 cảm biến LM35, xử lý dữ liệu và xuất kết quả lên máy tính qua Serial.
+* **Công nghệ:** Arduino, C++, JSON.
+* **Kỹ năng Git:** Feature Branch Workflow, xử lý Merge Conflict thủ công.
 
 ### 2. Thiết kế bo mạch điều khiển động cơ bước (STM32)
-* **Mô tả:** Thiết kế sơ đồ nguyên lý và mạch in (PCB) cho hệ thống điều khiển động cơ bước vòng kín (Closed-loop) sử dụng vi điều khiển STM32 và driver A4988.
+* **Mô tả:** Thiết kế PCB cho hệ thống điều khiển động cơ bước vòng kín sử dụng STM32 và driver A4988.
 * **Công cụ:** KiCad.
 
 ### 3. Hệ thống cảnh báo khoảng cách (Arduino)
-* **Mô tả:** Xây dựng hệ thống đo khoảng cách sử dụng cảm biến siêu âm HC-SR04, hiển thị cảnh báo qua còi Buzzer khi có vật cản ở phạm vi gần.
+* **Mô tả:** Sử dụng cảm biến siêu âm HC-SR04 và còi Buzzer cảnh báo vật cản.
 
 Hoạt động ngoại khóa
 ======
 * **Thành viên CLB BMA (Business Marketing Accounting) - PTIT**
-  * Tham gia tổ chức sự kiện Teambuilding "BIGGAME: ERROR".
+  * Tổ chức sự kiện Teambuilding "BIGGAME: ERROR".
 
 Kỹ năng mềm
 ======
 * Làm việc nhóm qua Git/GitHub.
 * Tư duy giải quyết vấn đề kỹ thuật (Troubleshooting).
-* Tổ chức sự kiện và quản lý thời gian.
